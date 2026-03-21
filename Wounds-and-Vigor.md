@@ -1,0 +1,1 @@
+[Wounds and Vigor](https://github.com/classicrp/FVTT-macros/blob/main/8.09%20Wounds%20and%20Vigor.pdf)
