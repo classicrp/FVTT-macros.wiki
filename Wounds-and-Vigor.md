@@ -1,1 +1,1 @@
-[Wounds and Vigor](https://github.com/classicrp/FVTT-macros/blob/main/8.09%20Wounds%20and%20Vigor.pdf)
+[Wounds and Vigor](https://github.com/classicrp/FVTT-macros/blob/6a64c449998fee8c0370c086c12decfe01d11f13/8.09%20Wounds%20and%20Vigor.pdf)
