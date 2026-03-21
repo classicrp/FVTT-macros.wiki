@@ -1,1 +1,1 @@
-[Revised Action Economy](https://github.com/classicrp/FVTT-macros/blob/main/8.05.14%20Revised%20Action%20Economy.pdf)
+[Revised Action Economy](https://github.com/classicrp/FVTT-macros/blob/6a64c449998fee8c0370c086c12decfe01d11f13/8.05.14%20Revised%20Action%20Economy.pdf)
